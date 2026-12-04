@@ -2,6 +2,10 @@
 
 A small original neon wave arcade game built with HTML, CSS, and JavaScript. No dependencies or copied art.
 
+## Play online
+
+[Play Neon Wave in your browser](https://raw.githack.com/berdlebrabis/vidjagame/main/index.html). If the preview shows a notice, choose **Open the page**, then click **Start game**.
+
 ## Run
 
 Download or clone this repository, then open `index.html` in a modern browser. Keep `index.html`, `style.css`, and `script.js` together in the same folder. No server or installation required.
